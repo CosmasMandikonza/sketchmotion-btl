@@ -1,0 +1,19 @@
+{
+  "id": "revision-case",
+  "description": "Baseline plan then a pacing revision - tests revision tier + ID stability + cache-friendly resend",
+  "request": {
+    "projectTitle": "Morning Ritual",
+    "creativeBrief": "Cozy 20-second coffee-brewing sequence, tactile close-ups, warm light.",
+    "aspectRatio": "9:16",
+    "frames": [
+      { "id": "r1", "order": 0, "title": "Kettle on", "durationMs": 3000, "description": "Hand places kettle on stove, blue flame ignites, steam wisp" },
+      { "id": "r2", "order": 1, "title": "Grind", "durationMs": 2500, "description": "Beans tumble into hand grinder, close on crank turning" },
+      { "id": "r3", "order": 2, "title": "Bloom", "durationMs": 3500, "description": "Water spirals onto grounds in pour-over, coffee blooming" },
+      { "id": "r4", "order": 3, "title": "First sip", "durationMs": 3000, "description": "Mug raised to window light, steam curling, eyes closing" }
+    ]
+  },
+  "revision": {
+    "instruction": "Tighten total runtime to about 10 seconds and make the bloom shot the emotional centerpiece.",
+    "focus": ["pacing", "shot durations"]
+  }
+}

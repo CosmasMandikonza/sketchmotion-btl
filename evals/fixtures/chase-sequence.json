@@ -1,0 +1,17 @@
+{
+  "id": "chase-sequence",
+  "description": "6-frame courier chase with heavy continuity load (props, screen direction)",
+  "request": {
+    "projectTitle": "Red Satchel",
+    "creativeBrief": "A bike courier races across a rainy city to deliver a red satchel before a drawbridge rises.",
+    "aspectRatio": "21:9",
+    "frames": [
+      { "id": "c1", "order": 0, "title": "The pickup", "durationMs": 2000, "motionNotes": "whip pan", "description": "Courier grabs red satchel from a doorway, rain starting, bike leaning on wall camera-right" },
+      { "id": "c2", "order": 1, "title": "Alley sprint", "durationMs": 2000, "motionNotes": "tracking left-to-right", "description": "Courier pedals hard through narrow alley moving left to right, satchel over right shoulder" },
+      { "id": "c3", "order": 2, "title": "Traffic weave", "durationMs": 2500, "motionNotes": "handheld follow", "description": "Weaving between cars at an intersection, headlights reflecting on wet asphalt" },
+      { "id": "c4", "order": 3, "title": "Shortcut stairs", "durationMs": 2000, "motionNotes": "low angle", "description": "Bike bounces down a staircase, sparks from pedal strike, satchel strap straining" },
+      { "id": "c5", "order": 4, "title": "Bridge warning", "durationMs": 2500, "motionNotes": "crash zoom", "description": "Drawbridge lights flashing, barrier lowering, courier seen small in background still moving left to right" },
+      { "id": "c6", "order": 5, "title": "The jump", "durationMs": 3000, "motionNotes": "slow motion arc", "description": "Bike airborne over the rising bridge gap, red satchel silhouetted against gray sky" }
+    ]
+  }
+}

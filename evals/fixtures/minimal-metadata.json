@@ -1,0 +1,14 @@
+{
+  "id": "minimal-metadata",
+  "description": "5-frame sequence with deliberately sparse metadata - stresses grounding honesty",
+  "request": {
+    "projectTitle": "Untitled",
+    "frames": [
+      { "id": "m1", "order": 0, "title": null, "durationMs": 2000, "description": null },
+      { "id": "m2", "order": 1, "title": "?", "durationMs": 2000, "description": "something falls" },
+      { "id": "m3", "order": 2, "title": null, "durationMs": 2000, "motionNotes": "fast" },
+      { "id": "m4", "order": 3, "title": "aftermath", "durationMs": 3000, "description": null },
+      { "id": "m5", "order": 4, "title": null, "durationMs": 2000, "description": "quiet" }
+    ]
+  }
+}

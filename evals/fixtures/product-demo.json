@@ -1,0 +1,22 @@
+{
+  "id": "product-demo",
+  "description": "4-frame smart-bottle product spot with director controls",
+  "request": {
+    "projectTitle": "HydraSense Launch Spot",
+    "creativeBrief": "15-second product reveal for a smart water bottle that glows when you need to hydrate. Energetic but premium.",
+    "aspectRatio": "16:9",
+    "directorControls": {
+      "mood": "optimistic, premium",
+      "pacing": "quick cuts building to a calm hold",
+      "camera": "dynamic push-ins",
+      "lighting": "bright studio with soft rim light",
+      "avoidList": ["text overlays", "hands covering the logo"]
+    },
+    "frames": [
+      { "id": "f1", "order": 0, "title": "Desk slump", "durationMs": 3000, "motionNotes": "slow push-in", "description": "Tired office worker slumped at a cluttered desk, afternoon light from window camera-left", "dialogue": null },
+      { "id": "f2", "order": 1, "title": "Bottle glow", "durationMs": 2500, "motionNotes": "rack focus to bottle", "description": "The HydraSense bottle on the desk edge begins to glow soft cyan", "dialogue": null },
+      { "id": "f3", "order": 2, "title": "First sip", "durationMs": 3500, "motionNotes": "orbit right", "description": "Worker lifts bottle and drinks; posture straightens, light brightens", "dialogue": null },
+      { "id": "f4", "order": 3, "title": "Hero shot", "durationMs": 3000, "motionNotes": "pull back and hold", "description": "Bottle centered on clean surface, logo forward, cyan glow steady", "dialogue": "HydraSense. Know when to flow." }
+    ]
+  }
+}

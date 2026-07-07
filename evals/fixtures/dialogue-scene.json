@@ -1,0 +1,14 @@
+{
+  "id": "dialogue-scene",
+  "description": "3-frame two-hander dialogue scene testing 180-degree rule handling",
+  "request": {
+    "projectTitle": "The Offer",
+    "creativeBrief": "Tense negotiation between a founder and an investor in a glass conference room at dusk.",
+    "aspectRatio": "16:9",
+    "frames": [
+      { "id": "d1", "order": 0, "title": "Establishing", "durationMs": 3000, "motionNotes": "slow dolly in", "description": "Wide two-shot: founder camera-left, investor camera-right, long table between, city dusk behind glass", "dialogue": "INVESTOR: The number is the number." },
+      { "id": "d2", "order": 1, "title": "Founder close", "durationMs": 2500, "motionNotes": "static", "description": "Over-the-shoulder on founder from investor side, founder lit warm from desk lamp", "dialogue": "FOUNDER: Then you don't understand what you're buying." },
+      { "id": "d3", "order": 2, "title": "Investor react", "durationMs": 2500, "motionNotes": "static", "description": "Reverse over-the-shoulder on investor, cool window light, faint smile forming", "dialogue": "INVESTOR: Enlighten me." }
+    ]
+  }
+}
